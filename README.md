@@ -24,9 +24,8 @@ Supervisor: Prof. Zuwei Liao, College of Chemical and Biological Engineering, Zh
 
 ### 📚 Publications
 
-1. Al-Dossary, O., Qadri, T. A., Khan, R. A., **Waheed, A.**, Alsubaie, B., Shehata, W. F., Al-Khayri, J. M., & Khan, A. (2026). Engineered carbon-based fertilizers for sustainable agriculture: physicochemical mechanisms of nutrient release, soil health improvement, and plant uptake. *RSC Advances*, 16(47), 61159–61182. [doi:10.1039/D6RA05512E](https://doi.org/10.1039/D6RA05512E) — *Review*
-2. Ali, A. M., **Waheed, A.**, Shahbaz, M., Mirani, A. A., Shahzad, K., Al-Zahrani, A. A., et al. (2023). Synergistic evaluation of co-torrefaction performance of rice husk and coffee bean ground blends for biosolid production for industrial fuel sustainability. *Fuel*, 343, 127891. [doi:10.1016/j.fuel.2023.127891](https://doi.org/10.1016/j.fuel.2023.127891) — *22 citations*
-3. **Waheed, A.**, Naqvi, S. R., & Ali, I. (2022). Co-torrefaction progress of biomass residue/waste obtained for high-value bio-solid products. *Energies*, 15(21), 8297. [doi:10.3390/en15218297](https://doi.org/10.3390/en15218297) — *Review · 37 citations*
+1. Ali, A. M., **Waheed, A.**, Shahbaz, M., Mirani, A. A., Shahzad, K., Al-Zahrani, A. A., et al. (2023). Synergistic evaluation of co-torrefaction performance of rice husk and coffee bean ground blends for biosolid production for industrial fuel sustainability. *Fuel*, 343, 127891. [doi:10.1016/j.fuel.2023.127891](https://doi.org/10.1016/j.fuel.2023.127891) — *22 citations*
+2. **Waheed, A.**, Naqvi, S. R., & Ali, I. (2022). Co-torrefaction progress of biomass residue/waste obtained for high-value bio-solid products. *Energies*, 15(21), 8297. [doi:10.3390/en15218297](https://doi.org/10.3390/en15218297) — *Review · 37 citations*
 
 <sub>Citation counts from Google Scholar, December 2026.</sub>
 
@@ -37,7 +36,7 @@ Supervisor: Prof. Zuwei Liao, College of Chemical and Biological Engineering, Zh
 - **Modeling & simulation:** CHEMKIN-PRO · RMG (Reaction Mechanism Generator)
 - **Optimization:** Bayesian optimization · Gaussian processes
 - **Programming:** Python · NumPy · pandas · SciPy · Matplotlib
-- **Domains:** chemical kinetics · reactor engineering · process optimization · biomass torrefaction · carbon-based materials · adsorption
+- **Domains:** chemical kinetics · reactor engineering · process optimization · biomass torrefaction · adsorption
 
 ---
 

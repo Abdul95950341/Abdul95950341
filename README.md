@@ -15,7 +15,6 @@ I work on process modeling and optimization for cleaner chemical production — 
 - **Electrified steam cracking** — Bayesian optimization of axial temperature profiles for n-decane cracking in plug-flow reactors, aimed at higher olefin yields with lower energy use.
 - **Detailed kinetic modeling** — free-radical pyrolysis mechanisms generated with RMG and solved in CHEMKIN-PRO.
 - **Hydrocarbon pyrolysis** — review work on molecular reconstruction and radical-initiator design.
-- **Environmental adsorption** — adsorbent research at the Institute of Process Engineering, Chinese Academy of Sciences (IPE-CAS).
 - **Biomass torrefaction** — co-torrefaction of agricultural residues for high-value bio-solid fuels.
 
 Supervisor: Prof. Zuwei Liao, College of Chemical and Biological Engineering, Zhejiang University.
